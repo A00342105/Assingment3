@@ -1,0 +1,360 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\shans\\Documents\\GitHub\\Assingment3\\Assingment3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\shans\\documents\\github\\assingment3\\assingment3\\assets\\script\\level2again.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\level2again.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\shans\\documents\\github\\assingment3\\assingment3\\assets\\script\\doorsq2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\doorsq2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\shans\\documents\\github\\assingment3\\assingment3\\assets\\script\\nextlvl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\nextlvl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\shans\\documents\\github\\assingment3\\assingment3\\assets\\script\\finishpoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\finishpoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\shans\\documents\\github\\assingment3\\assingment3\\assets\\script\\mainmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\mainmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\shans\\documents\\github\\assingment3\\assingment3\\assets\\script\\enemyaggrozone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\enemyaggrozone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\shans\\documents\\github\\assingment3\\assingment3\\assets\\script\\scenecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\scenecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\shans\\documents\\github\\assingment3\\assingment3\\assets\\script\\titlemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\titlemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\shans\\documents\\github\\assingment3\\assingment3\\assets\\script\\door.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\door.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\shans\\documents\\github\\assingment3\\assingment3\\assets\\script\\coinmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\coinmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\shans\\documents\\github\\assingment3\\assingment3\\assets\\script\\player_controler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\player_controler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\shans\\documents\\github\\assingment3\\assingment3\\assets\\script\\playeraudiocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\playeraudiocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\shans\\documents\\github\\assingment3\\assingment3\\assets\\script\\keymanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\keymanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\shans\\documents\\github\\assingment3\\assingment3\\assets\\script\\audio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\audio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\shans\\documents\\github\\assingment3\\assingment3\\assets\\script\\animationstring.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\animationstring.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\shans\\documents\\github\\assingment3\\assingment3\\assets\\script\\enemyhealth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\enemyhealth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\shans\\documents\\github\\assingment3\\assingment3\\assets\\script\\touchingdirections.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\touchingdirections.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\shans\\documents\\github\\assingment3\\assingment3\\assets\\script\\playerhealth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\playerhealth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\shans\\documents\\github\\assingment3\\assingment3\\assembly-csharp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assembly-csharp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\shans\\documents\\github\\assingment3\\assingment3\\assets\\script\\damage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\damage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "level2again.cs",
+              "DocumentMoniker": "C:\\Users\\shans\\Documents\\GitHub\\Assingment3\\Assingment3\\Assets\\script\\level2again.cs",
+              "RelativeDocumentMoniker": "Assets\\script\\level2again.cs",
+              "ToolTip": "C:\\Users\\shans\\Documents\\GitHub\\Assingment3\\Assingment3\\Assets\\script\\level2again.cs",
+              "RelativeToolTip": "Assets\\script\\level2again.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwBIAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T03:13:01.57Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "mainmenu.cs",
+              "DocumentMoniker": "C:\\Users\\shans\\Documents\\GitHub\\Assingment3\\Assingment3\\Assets\\script\\mainmenu.cs",
+              "RelativeDocumentMoniker": "Assets\\script\\mainmenu.cs",
+              "ToolTip": "C:\\Users\\shans\\Documents\\GitHub\\Assingment3\\Assingment3\\Assets\\script\\mainmenu.cs",
+              "RelativeToolTip": "Assets\\script\\mainmenu.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwBYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T02:20:22.726Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "scenecontroller.cs",
+              "DocumentMoniker": "C:\\Users\\shans\\Documents\\GitHub\\Assingment3\\Assingment3\\Assets\\script\\scenecontroller.cs",
+              "RelativeDocumentMoniker": "Assets\\script\\scenecontroller.cs",
+              "ToolTip": "C:\\Users\\shans\\Documents\\GitHub\\Assingment3\\Assingment3\\Assets\\script\\scenecontroller.cs",
+              "RelativeToolTip": "Assets\\script\\scenecontroller.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T02:08:51.466Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "finishpoint.cs",
+              "DocumentMoniker": "C:\\Users\\shans\\Documents\\GitHub\\Assingment3\\Assingment3\\Assets\\script\\finishpoint.cs",
+              "RelativeDocumentMoniker": "Assets\\script\\finishpoint.cs",
+              "ToolTip": "C:\\Users\\shans\\Documents\\GitHub\\Assingment3\\Assingment3\\Assets\\script\\finishpoint.cs",
+              "RelativeToolTip": "Assets\\script\\finishpoint.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T23:54:30.863Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "playeraudiocontroller.cs",
+              "DocumentMoniker": "C:\\Users\\shans\\Documents\\GitHub\\Assingment3\\Assingment3\\Assets\\script\\playeraudiocontroller.cs",
+              "RelativeDocumentMoniker": "Assets\\script\\playeraudiocontroller.cs",
+              "ToolTip": "C:\\Users\\shans\\Documents\\GitHub\\Assingment3\\Assingment3\\Assets\\script\\playeraudiocontroller.cs",
+              "RelativeToolTip": "Assets\\script\\playeraudiocontroller.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAgwCIAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T23:13:16.935Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "audio.cs",
+              "DocumentMoniker": "C:\\Users\\shans\\Documents\\GitHub\\Assingment3\\Assingment3\\Assets\\script\\audio.cs",
+              "RelativeDocumentMoniker": "Assets\\script\\audio.cs",
+              "ToolTip": "C:\\Users\\shans\\Documents\\GitHub\\Assingment3\\Assingment3\\Assets\\script\\audio.cs",
+              "RelativeToolTip": "Assets\\script\\audio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T22:51:42.092Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "nextlvl.cs",
+              "DocumentMoniker": "C:\\Users\\shans\\Documents\\GitHub\\Assingment3\\Assingment3\\Assets\\script\\nextlvl.cs",
+              "RelativeDocumentMoniker": "Assets\\script\\nextlvl.cs",
+              "ToolTip": "C:\\Users\\shans\\Documents\\GitHub\\Assingment3\\Assingment3\\Assets\\script\\nextlvl.cs",
+              "RelativeToolTip": "Assets\\script\\nextlvl.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T22:16:04.169Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "doorsq2.cs",
+              "DocumentMoniker": "C:\\Users\\shans\\Documents\\GitHub\\Assingment3\\Assingment3\\Assets\\script\\doorsq2.cs",
+              "RelativeDocumentMoniker": "Assets\\script\\doorsq2.cs",
+              "ToolTip": "C:\\Users\\shans\\Documents\\GitHub\\Assingment3\\Assingment3\\Assets\\script\\doorsq2.cs",
+              "RelativeToolTip": "Assets\\script\\doorsq2.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAzwBYAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T21:06:00.21Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "titlemanager.cs",
+              "DocumentMoniker": "C:\\Users\\shans\\Documents\\GitHub\\Assingment3\\Assingment3\\Assets\\script\\titlemanager.cs",
+              "RelativeDocumentMoniker": "Assets\\script\\titlemanager.cs",
+              "ToolTip": "C:\\Users\\shans\\Documents\\GitHub\\Assingment3\\Assingment3\\Assets\\script\\titlemanager.cs",
+              "RelativeToolTip": "Assets\\script\\titlemanager.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAgwBwAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T20:39:55.242Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Assembly-CSharp",
+              "DocumentMoniker": "C:\\Users\\shans\\Documents\\GitHub\\Assingment3\\Assingment3\\Assembly-CSharp.csproj",
+              "RelativeDocumentMoniker": "Assembly-CSharp.csproj",
+              "ToolTip": "C:\\Users\\shans\\Documents\\GitHub\\Assingment3\\Assingment3\\Assembly-CSharp.csproj",
+              "RelativeToolTip": "Assembly-CSharp.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAG4GAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-04T20:01:40.472Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "damage.cs",
+              "DocumentMoniker": "C:\\Users\\shans\\Documents\\GitHub\\Assingment3\\Assingment3\\Assets\\script\\damage.cs",
+              "RelativeDocumentMoniker": "Assets\\script\\damage.cs",
+              "ToolTip": "C:\\Users\\shans\\Documents\\GitHub\\Assingment3\\Assingment3\\Assets\\script\\damage.cs",
+              "RelativeToolTip": "Assets\\script\\damage.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAMAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T00:58:45.426Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "playerhealth.cs",
+              "DocumentMoniker": "C:\\Users\\shans\\Documents\\GitHub\\Assingment3\\Assingment3\\Assets\\script\\playerhealth.cs",
+              "RelativeDocumentMoniker": "Assets\\script\\playerhealth.cs",
+              "ToolTip": "C:\\Users\\shans\\Documents\\GitHub\\Assingment3\\Assingment3\\Assets\\script\\playerhealth.cs",
+              "RelativeToolTip": "Assets\\script\\playerhealth.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAA7wBgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T00:48:27.907Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "enemyaggrozone.cs",
+              "DocumentMoniker": "C:\\Users\\shans\\Documents\\GitHub\\Assingment3\\Assingment3\\Assets\\script\\enemyaggrozone.cs",
+              "RelativeDocumentMoniker": "Assets\\script\\enemyaggrozone.cs",
+              "ToolTip": "C:\\Users\\shans\\Documents\\GitHub\\Assingment3\\Assingment3\\Assets\\script\\enemyaggrozone.cs",
+              "RelativeToolTip": "Assets\\script\\enemyaggrozone.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAQwEgAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T23:31:39.502Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "door.cs",
+              "DocumentMoniker": "C:\\Users\\shans\\Documents\\GitHub\\Assingment3\\Assingment3\\Assets\\script\\door.cs",
+              "RelativeDocumentMoniker": "Assets\\script\\door.cs",
+              "ToolTip": "C:\\Users\\shans\\Documents\\GitHub\\Assingment3\\Assingment3\\Assets\\script\\door.cs",
+              "RelativeToolTip": "Assets\\script\\door.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAgwAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T20:56:08.505Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "keymanager.cs",
+              "DocumentMoniker": "C:\\Users\\shans\\Documents\\GitHub\\Assingment3\\Assingment3\\Assets\\script\\keymanager.cs",
+              "RelativeDocumentMoniker": "Assets\\script\\keymanager.cs",
+              "ToolTip": "C:\\Users\\shans\\Documents\\GitHub\\Assingment3\\Assingment3\\Assets\\script\\keymanager.cs",
+              "RelativeToolTip": "Assets\\script\\keymanager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T19:37:04.319Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "touchingdirections.cs",
+              "DocumentMoniker": "C:\\Users\\shans\\Documents\\GitHub\\Assingment3\\Assingment3\\Assets\\script\\touchingdirections.cs",
+              "RelativeDocumentMoniker": "Assets\\script\\touchingdirections.cs",
+              "ToolTip": "C:\\Users\\shans\\Documents\\GitHub\\Assingment3\\Assingment3\\Assets\\script\\touchingdirections.cs",
+              "RelativeToolTip": "Assets\\script\\touchingdirections.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAcwD0AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T19:52:53.153Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "coinmanager.cs",
+              "DocumentMoniker": "C:\\Users\\shans\\Documents\\GitHub\\Assingment3\\Assingment3\\Assets\\script\\coinmanager.cs",
+              "RelativeDocumentMoniker": "Assets\\script\\coinmanager.cs",
+              "ToolTip": "C:\\Users\\shans\\Documents\\GitHub\\Assingment3\\Assingment3\\Assets\\script\\coinmanager.cs",
+              "RelativeToolTip": "Assets\\script\\coinmanager.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAQwBQAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T17:00:12.698Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "player_controler.cs",
+              "DocumentMoniker": "C:\\Users\\shans\\Documents\\GitHub\\Assingment3\\Assingment3\\Assets\\script\\player_controler.cs",
+              "RelativeDocumentMoniker": "Assets\\script\\player_controler.cs",
+              "ToolTip": "C:\\Users\\shans\\Documents\\GitHub\\Assingment3\\Assingment3\\Assets\\script\\player_controler.cs",
+              "RelativeToolTip": "Assets\\script\\player_controler.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAqwC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T17:04:02.746Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "enemyhealth.cs",
+              "DocumentMoniker": "C:\\Users\\shans\\Documents\\GitHub\\Assingment3\\Assingment3\\Assets\\script\\enemyhealth.cs",
+              "RelativeDocumentMoniker": "Assets\\script\\enemyhealth.cs",
+              "ToolTip": "C:\\Users\\shans\\Documents\\GitHub\\Assingment3\\Assingment3\\Assets\\script\\enemyhealth.cs",
+              "RelativeToolTip": "Assets\\script\\enemyhealth.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T19:59:23.415Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "animationstring.cs",
+              "DocumentMoniker": "C:\\Users\\shans\\Documents\\GitHub\\Assingment3\\Assingment3\\Assets\\script\\animationstring.cs",
+              "RelativeDocumentMoniker": "Assets\\script\\animationstring.cs",
+              "ToolTip": "C:\\Users\\shans\\Documents\\GitHub\\Assingment3\\Assingment3\\Assets\\script\\animationstring.cs",
+              "RelativeToolTip": "Assets\\script\\animationstring.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAawAoAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T22:47:19.296Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
